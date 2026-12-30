@@ -120,6 +120,7 @@
     .dlg{padding:28px 32px 30px;}
   }
 </style>
+<link rel="stylesheet" href="media.css">
 </head>
 <body>
 
@@ -166,6 +167,14 @@
     </div>
     <ol class="ep-list" id="ep-list"></ol>
     <button type="button" class="more" id="ep-more" aria-expanded="false" aria-controls="ep-list" hidden><span id="ep-more-text"></span><span class="arrow" aria-hidden="true"></span></button>
+  </section>
+
+  <!-- GALLERY: the first four items from media.json. "More" opens media.html, which shows everything.
+       The block stays hidden while media.json is empty. -->
+  <section data-media-section aria-labelledby="media-heading" hidden>
+    <h2 id="media-heading">Reels &amp; media</h2>
+    <div class="m-grid" data-media-grid data-limit="4"></div>
+    <a class="btn line" href="media.html">More &rarr;</a>
   </section>
 
   <!-- COPY: one quote from a shiur -->
@@ -424,5 +433,6 @@
   }
 })();
 </script>
+<script src="media.js"></script>
 </body>
 </html>

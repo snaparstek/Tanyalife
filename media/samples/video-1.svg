@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+<rect width="960" height="540" fill="#132C3A"/>
+<rect x="0" y="526" width="960" height="14" fill="#FAE707"/>
+<text x="480.0" y="260.0" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="59" fill="#FFFFFF">Video 1</text>
+<text x="480.0" y="318.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#C4D1D9">your video goes here</text>
+</svg>

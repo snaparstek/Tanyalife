@@ -1,0 +1,33 @@
+/* Reels and media gallery. Used by the home page (a short row) and media.html (everything).
+   Colors come from the --ink / --slate / --yellow variables each page sets. */
+
+[data-media-section][hidden],#media-empty[hidden]{display:none;}
+
+.m-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;width:100%;}
+.m-grid-video{grid-template-columns:1fr;}
+
+.m-tile{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--slate);color:#FFFFFF;font:inherit;cursor:pointer;}
+.m-grid-video .m-tile{aspect-ratio:16/9;}
+.m-grid-photo .m-tile{aspect-ratio:1/1;}
+.m-tile img,.m-tile video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;pointer-events:none;}
+.m-tile:hover{outline:3px solid var(--yellow);}
+.m-tile:focus-visible{outline:3px solid var(--ink);outline-offset:3px;}
+
+.m-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;}
+.m-play svg{width:18px;height:18px;fill:currentColor;display:block;margin-left:2px;}
+.m-cap{position:absolute;left:0;right:0;bottom:0;padding:28px 10px 10px;background:linear-gradient(rgba(19,44,58,0),rgba(19,44,58,.92));font-size:13px;font-weight:bold;line-height:1.3;text-align:left;}
+.m-sample::after{content:"Sample";position:absolute;top:8px;left:8px;background:var(--yellow);color:var(--ink);font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:4px;}
+
+/* Viewer pop-up */
+dialog.m-view{border:0;border-radius:14px;padding:0;width:auto;max-width:94vw;max-height:92vh;overflow:hidden;background:#000000;color:#FFFFFF;box-shadow:0 20px 60px rgba(0,0,0,.45);}
+dialog.m-view::backdrop{background:rgba(19,44,58,.8);}
+.m-view-body video,.m-view-body img{display:block;width:auto;height:auto;max-width:94vw;max-height:88vh;margin:0 auto;}
+.m-view-body img[src$=".svg"]{width:min(94vw,520px);}
+.m-view-body iframe{display:block;width:min(94vw,900px);aspect-ratio:16/9;border:0;}
+.m-view-close{position:absolute;top:8px;right:8px;z-index:1;width:38px;height:38px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.92);color:#132C3A;font-size:24px;line-height:1;cursor:pointer;}
+
+@media (min-width:600px){
+  .m-grid{grid-template-columns:repeat(4,1fr);}
+  .m-grid-video{grid-template-columns:repeat(2,1fr);}
+  .m-grid-photo{grid-template-columns:repeat(3,1fr);}
+}

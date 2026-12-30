@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#132C3A"/>
+<rect x="0" y="786" width="800" height="14" fill="#FAE707"/>
+<text x="400.0" y="390.0" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="88" fill="#FFFFFF">Graphic 2</text>
+<text x="400.0" y="472.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#C4D1D9">your image goes here</text>
+</svg>

@@ -1,0 +1,11 @@
+[
+  {"type": "reel", "title": "Sample reel 1", "poster": "media/samples/reel-1.svg", "sample": true},
+  {"type": "reel", "title": "Sample reel 2", "poster": "media/samples/reel-2.svg", "sample": true},
+  {"type": "reel", "title": "Sample reel 3", "poster": "media/samples/reel-3.svg", "sample": true},
+  {"type": "reel", "title": "Sample reel 4", "poster": "media/samples/reel-4.svg", "sample": true},
+  {"type": "video", "title": "Sample video 1", "poster": "media/samples/video-1.svg", "sample": true},
+  {"type": "video", "title": "Sample video 2", "poster": "media/samples/video-2.svg", "sample": true},
+  {"type": "photo", "title": "Sample graphic 1", "src": "media/samples/photo-1.svg", "sample": true},
+  {"type": "photo", "title": "Sample graphic 2", "src": "media/samples/photo-2.svg", "sample": true},
+  {"type": "photo", "title": "Sample graphic 3", "src": "media/samples/photo-3.svg", "sample": true}
+]

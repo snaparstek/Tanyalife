@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media | Tanya Life</title>
+<meta name="description" content="Reels, videos and graphics from Tanya Life with Rabbi Shlomie Naparstek.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Media | Tanya Life with Rabbi Shlomie Naparstek">
+<meta property="og:description" content="Reels, videos and graphics from Tanya Life with Rabbi Shlomie Naparstek.">
+<meta property="og:url" content="https://www.tanyalife.com/media.html">
+<meta property="og:image" content="https://www.tanyalife.com/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    /* Same look as the home page: dark logo band on top, one centered column on white. */
+    --bg:#FFFFFF;
+    --ink:#132C3A;
+    --soft:#4A5F6C;
+    --yellow:#FAE707;
+    --line:#C9D3D9;
+    --tint:#F1F5F7;
+    --slate:#132C3A;
+    --display:Georgia,'Times New Roman',Times,serif;
+    --body:Arial,Helvetica,sans-serif;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box;}
+  html{background:var(--bg);}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%;}
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;}
+
+  header{background:var(--slate);border-bottom:6px solid var(--yellow);padding:30px 24px 26px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;}
+  header a{display:block;width:min(100%,420px);}
+  header .logo{width:100%;}
+  .byline{font-family:var(--display);font-weight:bold;font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:0;color:#FFFFFF;}
+
+  .page{max-width:880px;margin:0 auto;padding:40px 24px 28px;display:flex;flex-direction:column;gap:42px;text-align:center;}
+  .rule{height:4px;background:var(--yellow);border:0;margin:0;}
+
+  h1{font-family:var(--display);font-style:italic;font-weight:bold;font-size:clamp(38px,9vw,52px);line-height:1.05;margin:0;text-wrap:balance;}
+  h2{font-family:var(--display);font-weight:bold;font-size:17px;letter-spacing:.16em;text-transform:uppercase;margin:0;text-wrap:balance;}
+  section{display:flex;flex-direction:column;align-items:center;gap:18px;}
+  section > p{margin:0 auto;max-width:32em;color:var(--soft);}
+
+  .btn{display:inline-block;text-decoration:none;font-weight:bold;font-size:17px;border-radius:6px;padding:15px 28px;color:var(--ink);}
+  .btn.line{border:2px solid var(--ink);}
+
+  footer{display:flex;flex-direction:column;gap:6px;color:var(--soft);font-size:14px;}
+  footer strong{font-family:var(--display);font-style:italic;font-size:20px;color:var(--ink);}
+
+  @media (min-width:600px){
+    header{padding:40px 24px 34px;}
+    .page{padding-top:52px;gap:50px;}
+  }
+</style>
+<link rel="stylesheet" href="media.css">
+</head>
+<body>
+
+<header>
+  <a href="./"><img class="logo" src="img/logo.png" width="744" height="206" alt="Tanya Life, home"></a>
+  <p class="byline">with Rabbi Shlomie Naparstek</p>
+</header>
+
+<div class="page">
+
+  <section>
+    <h1>Media.</h1>
+    <p id="media-empty" hidden>Reels and videos are on their way.</p>
+  </section>
+
+  <!-- Each block below fills itself from media.json and stays hidden while it has nothing to show. -->
+  <section data-media-section aria-labelledby="m-reels" hidden>
+    <h2 id="m-reels">Reels</h2>
+    <div class="m-grid m-grid-reel" data-media-grid data-types="reel"></div>
+  </section>
+
+  <section data-media-section aria-labelledby="m-videos" hidden>
+    <h2 id="m-videos">Videos</h2>
+    <div class="m-grid m-grid-video" data-media-grid data-types="video"></div>
+  </section>
+
+  <section data-media-section aria-labelledby="m-photos" hidden>
+    <h2 id="m-photos">Photos &amp; graphics</h2>
+    <div class="m-grid m-grid-photo" data-media-grid data-types="photo"></div>
+  </section>
+
+  <section>
+    <a class="btn line" href="./">&larr; Back to Tanya Life</a>
+  </section>
+
+  <hr class="rule">
+
+  <footer>
+    <strong>Tanya Life</strong>
+    <span>Rabbi Shlomie Naparstek</span>
+    <span><a href="mailto:rabbishlomie@gmail.com">rabbishlomie@gmail.com</a></span>
+  </footer>
+
+</div>
+
+<script src="media.js"></script>
+</body>
+</html>
